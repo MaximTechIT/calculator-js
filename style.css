@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* во всю высоту экрана */
+
+}
+
+.calculator {
+    background-color: black;
+    width: 415px;
+    height: 606px;
+    padding: 20px;
+    border: 20px;
+    display: flex;
+    flex-direction: column;  /* вертикальная раскладка */
+    border-radius: 20px;
+}
+
+
+
+.burger-menu {
+    width: 14px;
+    height: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+
+header h1 {
+    color: #fff;
+    font-size: 20px;
+}
+
+.burger-menu {
+    width: 14px;
+    height: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.burger-menu span {
+    width: 100%;
+    height: 1px;
+    background-color: #fff;
+
+}
+
+
+#display {
+    width: 100%;
+    min-height: 150px;
+    background-color: black;
+    color: #fff;
+    display: flex;
+    align-items: flex-end; /* текст внизу дисплея */
+    justify-content: flex-end;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+
+.buttons {
+
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap: 10px;
+    flex: 1;
+}
+
+
+.buttons button {
+    background-color: grey;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+    padding: 0;
+}
+
+.buttons .clear {
+
+    background-color: yellow;
+    color: black;
+
+}
+
+.buttons .zero {
+    grid-column: span 2;
+}
